@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/phobia666/DSA_Rush/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/phobia666/DSA_Rush/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/phobia666/DSA_Rush/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/phobia666/DSA_Rush/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/phobia666/DSA_Rush/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/phobia666/DSA_Rush/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/phobia666/DSA_Rush/tree/master/0877-stone-game) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/phobia666/DSA_Rush/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/phobia666/DSA_Rush/tree/master/2396-strictly-palindromic-number) |
 ## String
 |  |
