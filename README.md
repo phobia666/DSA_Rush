@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/phobia666/DSA_Rush/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/phobia666/DSA_Rush/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/phobia666/DSA_Rush/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/phobia666/DSA_Rush/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/phobia666/DSA_Rush/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/phobia666/DSA_Rush/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/phobia666/DSA_Rush/tree/master/0088-merge-sorted-array) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/phobia666/DSA_Rush/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/phobia666/DSA_Rush/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/phobia666/DSA_Rush/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/phobia666/DSA_Rush/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/phobia666/DSA_Rush/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/phobia666/DSA_Rush/tree/master/0319-bulb-switcher) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/phobia666/DSA_Rush/tree/master/0048-rotate-image) |
 | [1260-shift-2d-grid](https://github.com/phobia666/DSA_Rush/tree/master/1260-shift-2d-grid) |
 | [1672-richest-customer-wealth](https://github.com/phobia666/DSA_Rush/tree/master/1672-richest-customer-wealth) |
 ## Enumeration
