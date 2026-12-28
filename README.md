@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/phobia666/DSA_Rush/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/phobia666/DSA_Rush/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/phobia666/DSA_Rush/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/phobia666/DSA_Rush/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/phobia666/DSA_Rush/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/phobia666/DSA_Rush/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/phobia666/DSA_Rush/tree/master/0509-fibonacci-number) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/phobia666/DSA_Rush/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/phobia666/DSA_Rush/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/phobia666/DSA_Rush/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/phobia666/DSA_Rush/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/phobia666/DSA_Rush/tree/master/0258-add-digits) |
 | [1260-shift-2d-grid](https://github.com/phobia666/DSA_Rush/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/phobia666/DSA_Rush/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/phobia666/DSA_Rush/tree/master/3867-sum-of-gcd-of-formed-pairs) |
