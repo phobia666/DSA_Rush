@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/phobia666/DSA_Rush/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/phobia666/DSA_Rush/tree/master/1991-find-the-middle-index-in-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/phobia666/DSA_Rush/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2239-find-closest-number-to-zero](https://github.com/phobia666/DSA_Rush/tree/master/2239-find-closest-number-to-zero) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/phobia666/DSA_Rush/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/phobia666/DSA_Rush/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/phobia666/DSA_Rush/tree/master/3069-distribute-elements-into-two-arrays-i) |
