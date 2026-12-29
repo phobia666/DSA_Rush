@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/phobia666/DSA_Rush/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/phobia666/DSA_Rush/tree/master/0345-reverse-vowels-of-a-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/phobia666/DSA_Rush/tree/master/0821-shortest-distance-to-a-character) |
+| [1844-replace-all-digits-with-characters](https://github.com/phobia666/DSA_Rush/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/phobia666/DSA_Rush/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/phobia666/DSA_Rush/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/phobia666/DSA_Rush/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
